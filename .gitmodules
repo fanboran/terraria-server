@@ -1,0 +1,4 @@
+[submodule "private"]
+	path = private
+	url = git@github.com:fanboran/terraria-server-private.git
+	branch = main
